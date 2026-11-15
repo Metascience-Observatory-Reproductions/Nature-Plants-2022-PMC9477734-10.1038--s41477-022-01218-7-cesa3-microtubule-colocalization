@@ -1,0 +1,28 @@
+sheet,panel,column,statistic,cell,published
+Figure 1,1f,0h,low 95% CI,Q59,0.14
+Figure 1,1f,0h,high 95% CI,Q60,0.26
+Figure 1,1f,0h,p,Q62,< 0.0001
+Figure 1,1f,24h,low 95% CI,R59,0.28
+Figure 1,1f,24h,high 95% CI,R60,0.34
+Figure 1,1f,24h,p,R62,< 0.0001
+Figure 1,1f,48h,low 95% CI,S59,0.62
+Figure 1,1f,48h,high 95% CI,S60,0.64
+Figure 1,1f,48h,p,S62,--
+Figure 1,1f,72h,low 95% CI,T59,0.59
+Figure 1,1f,72h,high 95% CI,T60,0.61
+Figure 1,1f,72h,p,T62,< 0.001
+Figure 1,1f,96h,low 95% CI,U59,0.36
+Figure 1,1f,96h,high 95% CI,U60,0.45
+Figure 1,1f,96h,p,U62,< 0.0001
+Figure 2,2g,WT,Mean,K33,0.627
+Figure 2,2g,WT,SD,K34,0.019
+Figure 2,2g,WT,low 95% CI,K35,0.619
+Figure 2,2g,WT,high 95% CI,K36,0.636
+Figure 2,2g,WT,N (foci),K37,22
+Figure 2,2g,WT,p,K38,--
+Figure 2,2g,pom2-8,Mean,L33,0.391
+Figure 2,2g,pom2-8,SD,L34,0.071
+Figure 2,2g,pom2-8,low 95% CI,L35,0.362
+Figure 2,2g,pom2-8,high 95% CI,L36,0.421
+Figure 2,2g,pom2-8,N (foci),L37,26
+Figure 2,2g,pom2-8,p,L38,<0.0001

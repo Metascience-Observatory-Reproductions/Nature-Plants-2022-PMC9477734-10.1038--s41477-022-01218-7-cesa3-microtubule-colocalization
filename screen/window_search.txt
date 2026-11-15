@@ -1,0 +1,16 @@
+41477_2022_1218_MOESM11_ESM.xlsx [Figure 3] col H row 1786 (+148 cells): draws 6008.. r=0.995284, a=-0.14731 b=0.01544, max residual 3.66e-01 (spread of the cells 0.633)
+-- 41477_2022_1218_MOESM11_ESM.xlsx [Figure 3]: 12 runs of >= 10 cells searched, 1 window(s) with |r| > 0.995
+-- 41477_2022_1218_MOESM12_ESM.xlsx [Figure 4]: 8 runs of >= 10 cells searched, 0 window(s) with |r| > 0.995
+-- 41477_2022_1218_MOESM13_ESM.xlsx [Figure 5]: 16 runs of >= 10 cells searched, 0 window(s) with |r| > 0.995
+-- 41477_2022_1218_MOESM14_ESM.xlsx [Supp. Fig. 4]: 7 runs of >= 10 cells searched, 0 window(s) with |r| > 0.995
+-- 41477_2022_1218_MOESM15_ESM.xlsx [Supp. Fig. 7]: 17 runs of >= 10 cells searched, 0 window(s) with |r| > 0.995
+-- 41477_2022_1218_MOESM16_ESM.xlsx [Supp. Fig. 8]: 5 runs of >= 10 cells searched, 0 window(s) with |r| > 0.995
+41477_2022_1218_MOESM10_ESM.xlsx [Figure 2] col L row 4 (+26 cells): draws 436.. r=1.000000, a=0.39001 b=0.06999, max residual 5.62e-05 (spread of the cells 0.268)
+-- 41477_2022_1218_MOESM10_ESM.xlsx [Figure 2]: 10 runs of >= 10 cells searched, 1 window(s) with |r| > 0.995
+41477_2022_1218_MOESM9_ESM.xlsx [Figure 1] col Q row 4 (+14 cells): draws 253.. r=1.000000, a=0.20001 b=0.08000, max residual 3.94e-05 (spread of the cells 0.359)
+41477_2022_1218_MOESM9_ESM.xlsx [Figure 1] col R row 4 (+50 cells): draws 267.. r=1.000000, a=0.32000 b=0.10000, max residual 4.76e-05 (spread of the cells 0.374)
+41477_2022_1218_MOESM9_ESM.xlsx [Figure 1] col S row 4 (+22 cells): draws 317.. r=0.999997, a=0.63000 b=0.02000, max residual 5.14e-05 (spread of the cells 0.0935)
+41477_2022_1218_MOESM9_ESM.xlsx [Figure 1] col T row 4 (+11 cells): draws 339.. r=0.999998, a=0.60000 b=0.02001, max residual 4.81e-05 (spread of the cells 0.0595)
+41477_2022_1218_MOESM9_ESM.xlsx [Figure 1] col U row 4 (+12 cells): draws 350.. r=1.000000, a=0.41001 b=0.07000, max residual 4.31e-05 (spread of the cells 0.257)
+-- 41477_2022_1218_MOESM9_ESM.xlsx [Figure 1]: 21 runs of >= 10 cells searched, 5 window(s) with |r| > 0.995
+total windows listed: 7
