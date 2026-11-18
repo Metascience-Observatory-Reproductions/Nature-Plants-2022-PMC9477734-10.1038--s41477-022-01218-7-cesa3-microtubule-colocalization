@@ -178,3 +178,7 @@ cd rngdetect_replay_kit && python replay.py
 `window_search.py` needs `openpyxl` and the eight workbooks: supplementary files 9 and 10 from the article, and 11 to 16 from `https://pmc-oa-opendata.s3.amazonaws.com/PMC9477734.1/41477_2022_1218_MOESM<N>_ESM.xlsx`.
 
 **Funding stated** (Funding; Acknowledgements). "Open access funding provided by Max Planck Society." "This work was supported by the project SHAPENET, 031L0177B, of the German Federal Ministry of Education and Research grants to A.S. R.S. acknowledges Deutsche Forschungsgemeinschaft grant 453188536. The Meyerowitz Laboratory was supported by the Howard Hughes Medical Institute."
+
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
